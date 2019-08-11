@@ -49,8 +49,8 @@ This is what we currently do.
 > - [x] Shift + Down Arrow (Optional): Moves focus to and toggles the selection state of the next node.
 > - [x] Shift + Up Arrow (Optional): Moves focus to and toggles the selection state of the previous node.
 > - [ ] Shift + Space (Optional): Selects contiguous nodes from the most recently selected node to the current node.
-> - [ ] Control + Shift + Home (Optional): Selects the node with focus and all nodes up to the first node. Optionally, moves focus to the first node.
-> - [ ] Control + Shift + End (Optional): Selects the node with focus and all nodes down to the last node. Optionally, moves focus to the last node.
+> - [x] Control + Shift + Home (Optional): Selects the node with focus and all nodes up to the first node. Optionally, moves focus to the first node.
+> - [x] Control + Shift + End (Optional): Selects the node with focus and all nodes down to the last node. Optionally, moves focus to the last node.
 > - [x] Control + A (Optional): Selects all nodes in the tree. Optionally, if all nodes are selected, it can also unselect all nodes.
 >
 > - [ ] In a single-select tree, moving focus may optionally unselect the previously selected node and select the newly focused node. This model of selection is known as "selection follows focus". Having selection follow focus can be very helpful in some circumstances and can severely degrade accessibility in others. For additional guidance, see Deciding When to Make Selection Automatically Follow Focus.
