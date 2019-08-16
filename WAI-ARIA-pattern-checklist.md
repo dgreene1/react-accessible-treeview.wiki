@@ -14,7 +14,7 @@
 > - [ ] If none of the nodes are selected before the tree receives focus, focus is set on the first node.
 > - [ ] If one or more nodes are selected before the tree receives focus, focus is set on the first selected node.
 
-The [examples](https://www.w3.org/TR/wai-aria-practices/#TreeView)  don't behave like this at the moment (?). Focus is set on the last element with focus before the tree dropped focus, or if it has never been interacted to, the first element. 
+The [examples](https://www.w3.org/TR/wai-aria-practices/#TreeView)  don't behave like this at the moment (?). Focus is set on the last element with focus before the tree dropped focus, or if it has never been interacted with, the first element. 
 This is what we currently do.
 
 <br/>
