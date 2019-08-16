@@ -53,7 +53,7 @@ This is what we currently do.
 > - [x] Control + Shift + End (Optional): Selects the node with focus and all nodes down to the last node. Optionally, moves focus to the last node.
 > - [x] Control + A (Optional): Selects all nodes in the tree. Optionally, if all nodes are selected, it can also unselect all nodes.
 >
-> - [ ] In a single-select tree, moving focus may optionally unselect the previously selected node and select the newly focused node. This model of selection is known as "selection follows focus". Having selection follow focus can be very helpful in some circumstances and can severely degrade accessibility in others. For additional guidance, see Deciding When to Make Selection Automatically Follow Focus.
+
 >
 > - [ ] If selecting or unselecting all nodes is an important function, implementing separate controls for these actions, such as buttons for "Select All" and "Unselect All", significantly improves accessibility.
 >
@@ -73,9 +73,7 @@ This is what we currently do.
 > - [x] selected nodes have aria-selected set to true.
 > - [x] All nodes that are selectable but not selected have aria-selected set to false.
 
-> - [ ] If the tree contains nodes that are not selectable, those nodes do not have the aria-selected state.
-
-Not applicable until nonselectable nodes are implemented.
+> - [x] If the tree contains nodes that are not selectable, those nodes do not have the aria-selected state.
 
 <br/>
 <br/>
